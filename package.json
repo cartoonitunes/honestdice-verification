@@ -1,0 +1,11 @@
+{
+  "name": "honestdice-verification",
+  "version": "1.0.0",
+  "description": "Byte-for-byte verification of the HonestDice contract (0xc4c51de1abf5d60dbd329ec0f999fd8f021ae9fc)",
+  "scripts": {
+    "verify": "node verify.js"
+  },
+  "dependencies": {
+    "solc": "^0.4.0"
+  }
+}
